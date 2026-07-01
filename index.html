@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes" />
+    <title>Earn Rewards – Ipsos Surveys</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: #f2f5fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 16px;
+            margin: 0;
+        }
+        .container {
+            max-width: 440px;
+            width: 100%;
+            background: #ffffff;
+            border-radius: 28px;
+            padding: 32px 24px 28px;
+            box-shadow: 0 8px 32px rgba(0, 20, 50, 0.06);
+            text-align: center;
+        }
+
+        /* Trust badge */
+        .trust-badge {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1a4cff;
+            background: #eef3ff;
+            display: inline-block;
+            padding: 4px 16px;
+            border-radius: 30px;
+            letter-spacing: 0.3px;
+            margin-bottom: 14px;
+        }
+
+        /* Headline */
+        h1 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #0a1a3a;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+        h1 span {
+            color: #1a4cff;
+        }
+
+        /* Sub */
+        .sub {
+            font-size: 16px;
+            color: #3d4e6b;
+            margin-bottom: 18px;
+            font-weight: 400;
+        }
+
+        /* Short bullet list */
+        .benefits {
+            text-align: left;
+            margin: 16px 0 20px;
+            padding: 0;
+        }
+        .benefits li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 15px;
+            color: #1a2a4a;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f3f8;
+        }
+        .benefits li:last-child {
+            border-bottom: none;
+        }
+        .benefits .icon {
+            font-size: 20px;
+            width: 32px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        /* Age + free tag */
+        .age-tag {
+            font-size: 13px;
+            color: #1a7a3a;
+            background: #e6f7ec;
+            display: inline-block;
+            padding: 3px 14px;
+            border-radius: 30px;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        /* CTA Button */
+        .cta-btn {
+            display: block;
+            width: 100%;
+            background: #1a4cff;
+            color: #fff;
+            font-size: 20px;
+            font-weight: 700;
+            padding: 17px 20px;
+            border: none;
+            border-radius: 60px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: 0.2s;
+            box-shadow: 0 6px 20px rgba(26, 76, 255, 0.30);
+            margin: 6px 0 14px;
+        }
+        .cta-btn:hover {
+            background: #0f3fd9;
+        }
+        .cta-btn:active {
+            transform: scale(0.97);
+        }
+
+        /* Short disclaimer – CRITICAL compliance line */
+        .fineprint {
+            font-size: 12px;
+            color: #7a8aa3;
+            line-height: 1.5;
+            background: #f8faff;
+            padding: 12px 14px;
+            border-radius: 14px;
+            border: 1px solid #eef2f9;
+            margin-top: 12px;
+        }
+        .fineprint strong {
+            color: #b45a0c;
+        }
+
+        .footer {
+            font-size: 11px;
+            color: #9aabbf;
+            margin-top: 14px;
+        }
+        .footer a {
+            color: #1a4cff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Trust -->
+    <div class="trust-badge">🏛️ Ipsos – Global Leader</div>
+
+    <!-- Headline -->
+    <h1>Earn <span>Rewards</span> for Your Opinions</h1>
+    <p class="sub">Join Australia’s trusted research community.</p>
+
+    <!-- Short benefits -->
+    <ul class="benefits">
+        <li><span class="icon">🎁</span> Win gift cards &amp; exciting prizes</li>
+        <li><span class="icon">⏱️</span> Short surveys – 5 minutes or less</li>
+        <li><span class="icon">🏢</span> Influence top global brands</li>
+    </ul>
+
+    <!-- Age restriction (matches offer) -->
+    <div class="age-tag">🟢 Open to AU residents aged 25+</div>
+
+    <!-- CTA -->
+    <a href="#" id="ctaButton" class="cta-btn">→ Join Free &amp; Start Earning</a>
+
+    <!-- Critical compliance: NO job / NO cash -->
+    <div class="fineprint">
+        <strong>Not a job.</strong> This is a rewards community. Earn prizes, not cash. T&amp;C apply.
+        <a href="#" onclick="alert('Privacy Policy'); return false;">Privacy</a> ·
+        <a href="#" onclick="alert('Terms'); return false;">Terms</a>
+    </div>
+
+    <div class="footer">
+        <a href="#" onclick="alert('© 2026 Ipsos'); return false;">© 2026</a>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // 🔥 REPLACE with your actual MaxBounty tracking link (ID: 19891)
+        const TRACKING_LINK = "YOUR_TRACKING_LINK_HERE";
+
+        const cta = document.getElementById('ctaButton');
+        cta.addEventListener('click', function(e) {
+            e.preventDefault();
+            if (!TRACKING_LINK || TRACKING_LINK === "YOUR_TRACKING_LINK_HERE") {
+                alert("⚠️ Please set your tracking link in the HTML.");
+                return;
+            }
+            cta.textContent = 'Redirecting...';
+            cta.style.opacity = '0.6';
+            cta.style.pointerEvents = 'none';
+            setTimeout(function() {
+                window.location.href = TRACKING_LINK;
+            }, 250);
+        });
+    })();
+</script>
+
+</body>
+</html>
